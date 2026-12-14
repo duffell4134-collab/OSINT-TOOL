@@ -86,6 +86,19 @@ export const OSINT_TOOLS_CATALOG: OSINTTool[] = [
     tags: ['Username', 'Domains', 'Instant Lookup'],
   },
 
+  {
+    id: 'tool-usersearch',
+    name: 'UserSearch',
+    category: 'Username Recon',
+    description: 'Username, email and phone research across public sources and integrated premium data. Some username searches need no account; full access requires an account and premium data is paid.',
+    url: 'https://usersearch.com/',
+    free: true,
+    pricing: 'Freemium',
+    requiresRegistration: true,
+    hasApi: true,
+    tags: ['Username', 'Email', 'Phone', 'Public Sources', 'Premium Data'],
+  },
+
   // Email Search & Verify
   {
     id: 'tool-epieos',
